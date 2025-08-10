@@ -1,0 +1,16 @@
+"""
+TIPOS DE DATOOS
+ENTEROS: FLOAT
+
+"""
+
+"""
+1. TIPO FLOTANTE O DECIMAL
+2. SEGUNDO TIPO DE PRINT
+
+"""
+#CRANDO VARIABLES
+var1=35.988
+var2=20.37140
+print(" EL VALOR DE MI VARIABLE VAR 1 ES:  {} Y EL VALOR DE MI VARIABLE VAR 2 ES:{}".format(var1,var2))
+print("EL VALOR DE MI VARIABLE VAR 2 modificada es : {}".format(f"{var2:.2f}"))
